@@ -1,6 +1,6 @@
 # Rancangan: Meja Ide gussur.com
 
-Status: menunggu persetujuan Agus
+Status: **dibatalkan** 26 Desember 2026. Digantikan pengembangan utas menjadi artikel di repo `gussur/konten.blog`.
 
 ## Tujuan
 
